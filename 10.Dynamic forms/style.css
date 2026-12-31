@@ -1,0 +1,239 @@
+
+/* Root Variables */
+:root {
+    --model-duration: 0.5s;
+}
+
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Header Section */
+header {
+    min-height: 100vh;
+
+     background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+        ),
+        url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1920");
+
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Main Content */
+.content-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Heading */
+.content-container h1 {
+    font-size: 4rem;
+    color: white;
+}
+
+/* Paragraph */
+.content-container p {
+    max-width: 600px;
+    margin-bottom: 40px;
+
+    text-align: center;
+    color: white;
+    line-height: 24px;
+}
+
+/* Signup Button */
+.cta-btn {
+    padding: 12px 30px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: crimson;
+    color: white;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background-color: darkred;
+}
+
+
+/* Modal Background */
+.model-container {
+    background-color: rgba(0, 0, 0, 0.7);
+
+    display: none;
+
+    position: fixed;
+
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+
+    z-index: 1000;
+}
+
+/* Modal Box */
+.model {
+    background: white;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 400px;
+    max-width: 90%;
+
+    overflow: hidden;
+
+    animation: popup var(--model-duration);
+}
+
+/* Popup Animation */
+@keyframes popup {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -60%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* Modal Content */
+.model-content {
+    padding: 25px;
+}
+
+/* Modal Heading */
+.model-content h1 {
+    text-align: center;
+    color: crimson;
+    margin-top: 10px;
+}
+
+/* Form Fields */
+.model-form div {
+    margin: 20px 0;
+}
+
+/* Labels */
+.model-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+.model-form .form-input {
+    padding: 12px;
+
+    width: 100%;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    outline: none;
+    font-size: 14px;
+}
+
+.form-input:focus {
+    border-color: crimson;
+}
+
+/* Close Button */
+.close-btn {
+    background: transparent;
+
+    border: none;
+
+    font-size: 28px;
+
+    position: absolute;
+
+    top: 8px;
+    right: 15px;
+
+    cursor: pointer;
+    color: #333;
+}
+
+/* Submit Button */
+.model-container .submit-btn {
+    padding: 12px 30px;
+
+    width: 100%;
+
+    font-weight: bold;
+    font-size: 16px;
+
+    background: crimson;
+
+    border: none;
+    border-radius: 5px;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: darkred;
+}
+
+/* Show Modal */
+.model-container.show-model {
+    display: block;
+}
+
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .content-container h1 {
+        font-size: 2.3rem;
+    }
+
+    .content-container p {
+        font-size: 14px;
+    }
+
+    .model {
+        width: 90%;
+    }
+
+}

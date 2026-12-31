@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Signup Popup</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+
+        <div class="content-container">
+
+            <h1>Welcome to the Real World</h1>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Suscipit blanditiis optio sapiente eius explicabo.
+                At cum consequatur repellendus officia voluptas.
+                Amet laboriosam voluptatibus ex labore dolorum dolorem error aspernatur.
+            </p>
+
+            <button class="cta-btn" id="open">
+                Sign Up
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Signup Popup Section -->
+    <section class="model-container" id="model">
+
+        <div class="model">
+
+            <!-- Close Button -->
+            <button class="close-btn" id="close">
+                &times;
+            </button>
+
+            <div class="model-content">
+
+                <h1>Sign Up</h1>
+
+                <!-- Signup Form -->
+                <form class="model-form" id="signupForm">
+
+                    <div>
+                        <label for="name">Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your name"
+                            class="form-input"
+                            required
+                        >
+                    </div>
+
+
+                    <div>
+                        <label for="email">Email</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            class="form-input"
+                            required
+                        >
+                    </div>
+
+
+                    <div>
+                        <label for="password">Password</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            class="form-input"
+                            required
+                        >
+                    </div>
+
+
+                    <div>
+                        <label for="confirmPassword">
+                            Confirm Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm your password"
+                            class="form-input"
+                            required
+                        >
+                    </div>
+
+
+                    <input
+                        type="submit"
+                        value="Submit"
+                        class="submit-btn"
+                    >
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- JavaScript File -->
+    <script src="dynamic.js"></script>
+
+</body>
+
+</html>

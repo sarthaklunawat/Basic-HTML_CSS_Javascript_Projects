@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>3D Animated Navigation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <h2 class="logo">MY PORTFOLIO</h2>
+
+        <div class="toggle-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </nav>
+
+    <!-- Navigation Links -->
+    <ul class="nav-list">
+        <li class="link active" data-page="0">Home</li>
+        <li class="link" data-page="1">Project</li>
+        <li class="link" data-page="2">About</li>
+    </ul>
+
+    <!-- Main Page Container -->
+    <header class="page-container">
+
+        <span class="overlay"></span>
+
+        <!-- Home Page -->
+        <section class="page home active">
+            <div class="content">
+                <p class="subtitle">WELCOME TO MY WORLD</p>
+                <h1 class="title">Explore The World</h1>
+                <p class="description">
+                    Discover beautiful places and amazing experiences.
+                </p>
+            </div>
+        </section>
+
+        <!-- Project Page -->
+        <section class="page project">
+            <div class="content">
+                <p class="subtitle">MY CREATIVE WORK</p>
+                <h1 class="title">My Projects</h1>
+                <p class="description">
+                    Turning creative ideas into amazing digital experiences.
+                </p>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section class="page about">
+            <div class="content">
+                <p class="subtitle">WHO AM I?</p>
+                <h1 class="title">Frontend Developer</h1>
+                <p class="description">
+                    Creating modern, responsive and interactive websites.
+                </p>
+            </div>
+        </section>
+
+    </header>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
